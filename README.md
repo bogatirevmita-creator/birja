@@ -1,1 +1,1 @@
-# birja
+ Мы еще не подготовили, есть только наброски miro: https://miro.com/welcomeonboard/N29DWmZQR3JVQ2ljN3hOWjZTL0txdnBZaXpJRTIxOHdBT2RQVXBQckxuNCtLaVlremNxYXBpL2RLajhieDhjSys0Sm9qZGJLQ3dyazIrT21OTDdxeE1nMzVyMHVZdEdCd0VZc3ZoNHRzQStUSC94ZU1kT3ZubDB4azBXYlFYMnhyVmtkMG5hNDA3dVlncnBvRVB2ZXBnPT0hdjE=?share_link_id=37747191314
